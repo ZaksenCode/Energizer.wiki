@@ -24,7 +24,8 @@ function LoadBlockFunc(id)
 ```lua
 function load_all_data()
 ```
-Вызывается автоматический при загрузки мира, сохраняет все данные блоков в файл в мире: `energizer_blocks.txt`
+Вызывается автоматический при загрузки мира, загружает все данные блоков из файла в мире: `energizer_blocks.txt`
 ```lua
 function load_all_data()
 ```
+Вызывается автоматический при созранении мира, сохранят все данные блоков в файл в мире: `energizer_blocks.txt`
