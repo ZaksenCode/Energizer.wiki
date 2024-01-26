@@ -13,3 +13,7 @@ function CreateMachine(x, y, z, "test_block", 500, 1000, {})
 function RemoveMachine(x, y, z)
 ```
 Удаляет данный блок из общай таблицы
+```lua
+CreateBlockFunc(id, func)
+```
+Записывает функцию для блока в таблицу фунций (необходимо создавать до создание блока, желательно на стадии инициализации мода их world.lua)
