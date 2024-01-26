@@ -21,3 +21,10 @@ function CreateBlockFunc(id, func)
 function LoadBlockFunc(id)
 ```
 используется для загрузки функции из глобальной таблицы (для загрузки блоков)
+```lua
+function load_all_data()
+```
+Вызывается автоматический при загрузки мира, сохраняет все данные блоков в файл в мире: `energizer_blocks.txt`
+```lua
+function load_all_data()
+```
