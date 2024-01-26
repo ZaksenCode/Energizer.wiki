@@ -12,7 +12,7 @@ function CreateMachine(x, y, z, "test_block", 500, 1000, {})
 ```lua
 function RemoveMachine(x, y, z)
 ```
-Удаляет данный блок из общей таблицы
+Удаляет данный блок из общай таблицы
 ```lua
 function CreateBlockFunc(id, func)
 ```
