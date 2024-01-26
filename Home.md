@@ -1,1 +1,1 @@
-Welcome to the Energizer wiki!
+Добро пожаловать на Energizer wiki!
