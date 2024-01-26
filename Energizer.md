@@ -5,3 +5,11 @@
 function GetMachine(x, y, z)
 ```
 Получает объект класса Machine_block по указаной позиции, вернет `nil` если данного блока не существует или если оне не принадлежит апи
+```lua
+function CreateMachine(x, y, z, "test_block", 500, 1000, {})
+```
+Создает объект класса Machine_block и автоматически записывает его в общаю таблицу
+```lua
+function RemoveMachine(x, y, z)
+```
+Удаляет данный блок из общай таблицы
