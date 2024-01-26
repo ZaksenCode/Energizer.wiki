@@ -1,5 +1,6 @@
 ## Energizer
-Небольшая библеотека для создание блоков и работы с энергией
+Небольшая библеотека для создание блоков и работы с энергией <br />
+Более подробное описание каждого метода можно найти в файле [main.lua](https://github.com/ZaksenCode/Energizer/blob/master/scripts/main.lua)
 ## Глобальные методы
 ```lua
 function GetMachine(x, y, z)
