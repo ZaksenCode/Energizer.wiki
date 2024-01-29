@@ -3,7 +3,7 @@
 Более подробное описание каждого метода можно найти в файле [main.lua](https://github.com/ZaksenCode/Energizer/blob/master/scripts/main.lua)
 ## Глобальные методы
 ```lua
-function GetMachine(x, y, z)
+function GetBlock(x, y, z)
 ```
 Получает объект класса Machine_block по указаной позиции, вернет `nil` если данного блока не существует или если он не принадлежит глобальной таблице блоков
 ```lua
@@ -11,7 +11,7 @@ function CreateMachine(x, y, z, "test_block", 500, 1000, {})
 ```
 Создает объект класса Machine_block и автоматически записывает его в общаю таблицу
 ```lua
-function RemoveMachine(x, y, z)
+function RemoveBlock(x, y, z)
 ```
 Удаляет данный блок из общай таблицы
 ```lua
