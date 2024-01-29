@@ -27,6 +27,6 @@ function load_all_data()
 ```
 Вызывается автоматический при загрузки мира, загружает все данные блоков из файла в мире: `energizer_blocks.txt`
 ```lua
-function load_all_data()
+function save_all_data()
 ```
 Вызывается автоматический при созранении мира, сохраняет все данные блоков в файл в мире: `energizer_blocks.txt`
